@@ -30,6 +30,7 @@ module "virtual_machine" {
   location                   = var.location
   zone                       = "1"
   encryption_at_host_enabled = false
+  patch_assessment_mode      = "AutomaticByPlatform"
 
   managed_identities = {
     system_assigned = true
