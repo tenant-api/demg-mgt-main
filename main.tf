@@ -31,6 +31,10 @@ module "virtual_machine" {
   zone                       = "1"
   encryption_at_host_enabled = false
 
+  managed_identities = {
+    system_assigned = true
+  }
+
   source_image_reference = {
     publisher = "Canonical"
     offer     = "0001-com-ubuntu-server-jammy"
